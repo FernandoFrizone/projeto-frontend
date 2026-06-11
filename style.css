@@ -1,0 +1,126 @@
+/* style.css */
+
+/* Efeito de hover na lista de categorias do Offcanvas */
+#lista-categorias-sidebar .list-group-item { 
+    cursor: pointer; 
+    border-radius: 0; 
+    transition: background-color 0.2s; 
+}
+#lista-categorias-sidebar .list-group-item:hover { 
+    background-color: #f3f3f3; 
+}
+
+/* Cards da Listagem Geral */
+.produto-card-link { 
+    cursor: pointer; 
+    transition: transform 0.2s ease, box-shadow 0.2s ease; 
+}
+.produto-card-link:hover { 
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important; 
+}
+.produto-card-link:hover .card-title { 
+    color: #e47911; 
+    text-decoration: underline; 
+}
+
+body { 
+    background-color: #eaeded; 
+}
+
+/* Vitrine de Carrossel Horizontal da Home */
+.scroll-horizontal { 
+    display: flex; 
+    overflow-x: auto; 
+    gap: 15px; 
+    padding-bottom: 10px; 
+    scrollbar-width: none; 
+}
+.scroll-horizontal::-webkit-scrollbar { 
+    display: none; 
+}
+
+.card-categoria-amada { 
+    min-width: 140px; 
+    height: 140px; 
+    background-color: #dcedc8; 
+    border-radius: 8px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    cursor: pointer; 
+    transition: transform 0.2s; 
+}
+.card-categoria-amada:hover { 
+    transform: scale(1.05); 
+}
+.card-categoria-amada img { 
+    max-width: 80px; 
+    max-height: 80px; 
+    object-fit: contain; 
+}
+
+.card-destaque-bola { 
+    min-width: 110px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    cursor: pointer; 
+    transition: transform 0.2s; 
+}
+.card-destaque-bola:hover { 
+    transform: scale(1.05); 
+}
+.bola-laranja { 
+    width: 100px; 
+    height: 100px; 
+    background-color: #ff6a00; 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    margin-bottom: 8px; 
+    box-shadow: inset 0 -3px 5px rgba(0,0,0,0.2); 
+}
+.bola-laranja img { 
+    max-width: 65px; 
+    max-height: 65px; 
+    object-fit: contain; 
+}
+.bola-laranja .texto-destaque { 
+    font-size: 2rem; 
+    font-weight: bold; 
+    color: #fff; 
+}
+
+/* Hacks para deixar o widget de tradução invisível */
+.goog-te-banner-frame.skiptranslate, iframe.goog-te-banner-frame { 
+    display: none !important; 
+}
+body { 
+    top: 0px !important; 
+}
+#goog-gt-tt, .goog-te-balloon-frame { 
+    display: none !important; 
+}
+.goog-text-highlight { 
+    background-color: transparent !important; 
+    box-shadow: none !important; 
+}
+
+/* Miniaturas da Galeria de Fotos no SPA */
+.miniatura-galeria { 
+    width: 60px; 
+    height: 60px; 
+    object-fit: contain; 
+    border: 2px solid #ddd; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    padding: 2px; 
+    transition: border-color 0.2s; 
+    background-color: white; 
+}
+.miniatura-galeria:hover, .miniatura-galeria.ativa { 
+    border-color: #ff6a00; 
+}
